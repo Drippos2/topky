@@ -1,0 +1,131 @@
+{
+  "theme": "LIGHT",
+  "archetype": "1 (Organic & Earthy)",
+  "brand_name": "Penzión TOPKY",
+  "mood": "Luxurious, Serene, Grounded, Natural Elegance, Editorial",
+  "colors": {
+    "background": {
+      "primary": "#F9F6F0",
+      "secondary": "#FFFFFF",
+      "tertiary": "#F0EBE1"
+    },
+    "text": {
+      "primary": "#1A2F2B",
+      "secondary": "#4A5D58",
+      "muted": "#7C8D88",
+      "inverse": "#F9F6F0"
+    },
+    "brand": {
+      "forest_green": "#1A2F2B",
+      "sage_green": "#7A8F82",
+      "lake_blue": "#214252",
+      "warm_wood": "#C29B70"
+    },
+    "surface": {
+      "glass": "bg-white/70 backdrop-blur-xl border border-white/40",
+      "card": "bg-white border border-[#E5DFD3]"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Cormorant Garamond, serif",
+      "body": "Manrope, sans-serif"
+    },
+    "scales": {
+      "h1": "text-5xl md:text-6xl+ font-light tracking-tight leading-none",
+      "h2": "text-3xl md:text-5xl font-light tracking-tight leading-tight",
+      "h3": "text-2xl md:text-3xl font-light tracking-tight",
+      "h4": "text-xl font-medium tracking-normal",
+      "body": "text-base md:text-lg font-light leading-relaxed",
+      "overline": "text-xs font-semibold tracking-[0.2em] uppercase"
+    }
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section_padding": "py-24 md:py-32",
+    "grid": {
+      "rooms": "grid-cols-1 md:grid-cols-2 gap-8 md:gap-12",
+      "surroundings": "grid-cols-1 md:grid-cols-3 gap-6 md:gap-8",
+      "gallery": "columns-1 sm:columns-2 md:columns-3 gap-4"
+    },
+    "alignment": "Left-aligned for text clarity, centered for impactful hero/quotes. Generous negative space."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#1A2F2B] text-[#F9F6F0] px-8 py-4 rounded-none hover:bg-[#214252] transition-colors duration-300 font-medium text-sm tracking-widest uppercase",
+      "secondary": "border border-[#1A2F2B] text-[#1A2F2B] bg-transparent px-8 py-4 rounded-none hover:bg-[#1A2F2B] hover:text-[#F9F6F0] transition-colors duration-300 font-medium text-sm tracking-widest uppercase"
+    },
+    "header": {
+      "style": "fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-[#E5DFD3]/50 transition-all duration-300",
+      "nav_links": "hidden md:flex gap-8 text-sm font-medium tracking-wide text-[#1A2F2B]",
+      "language_switcher": "flex gap-2 text-sm font-medium tracking-widest uppercase text-[#7C8D88]"
+    },
+    "cards": {
+      "room_card": "group cursor-pointer flex flex-col gap-4",
+      "surrounding_card": "relative overflow-hidden group aspect-[4/5]"
+    }
+  },
+  "media": {
+    "logo": {
+      "url": "https://customer-assets.emergentagent.com/job_6519e557-269e-4938-ae14-69e2921b4a07/artifacts/857evp5l_logo.jpg",
+      "description": "Black/dark navy silhouette of the pension building with trees on white background. Arched text 'Penzión TOPKY'.",
+      "placement": "Header (left), Footer (center or left)"
+    },
+    "images": {
+      "hero_lake": {
+        "url": "https://images.pexels.com/photos/5041299/pexels-photo-5041299.jpeg",
+        "description": "Peaceful lodge by a calm mountain lake with reflection at sunset."
+      },
+      "room_family": {
+        "url": "https://images.pexels.com/photos/27638174/pexels-photo-27638174.jpeg",
+        "description": "A stylish bedroom featuring a double bed with white bedding, wooden walls."
+      },
+      "room_maisonette": {
+        "url": "https://images.unsplash.com/photo-1731336478850-6bce7235e320?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjB3b29kZW4lMjBob3RlbCUyMHJvb218ZW58MHx8fHwxNzgxODI1OTE4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Bedroom with white bed and wooden headboard."
+      },
+      "wellness_sauna": {
+        "url": "https://images.pexels.com/photos/5979571/pexels-photo-5979571.jpeg",
+        "description": "Women relaxing in a wooden sauna with glass window overlooking nature."
+      },
+      "restaurant_food": {
+        "url": "https://images.pexels.com/photos/15671273/pexels-photo-15671273.jpeg",
+        "description": "Creative presentation of gourmet appetizers on elegant plates."
+      },
+      "activity_paddleboard": {
+        "url": "https://images.pexels.com/photos/17297336/pexels-photo-17297336.jpeg",
+        "description": "Paddleboarding on a serene lake in lush green surroundings."
+      },
+      "activity_hiking": {
+        "url": "https://images.pexels.com/photos/28531119/pexels-photo-28531119.jpeg",
+        "description": "Serene forest path illuminated by sunlight."
+      },
+      "activity_winter": {
+        "url": "https://images.unsplash.com/photo-1670083574428-0cde88ea8d34?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwxfHxzbm93eSUyMG1vdW50YWlucyUyMHJlc29ydHxlbnwwfHx8fDE3ODE4MjU5MzN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Snowy mountains."
+      }
+    },
+    "image_treatment": "Hero images must have bg-black/30 or gradient overlay for text legibility. Other images should be clean, high resolution, with subtle zoom-in on hover. Avoid heavy borders; rely on pure geometry."
+  },
+  "motion": {
+    "hover": "transform transition-transform duration-500 hover:scale-[1.02]",
+    "reveal": "Use Framer Motion for fade-up on scroll (y: 20, opacity: 0 to 1, duration 0.6s, ease: easeOut)",
+    "image_hover": "overflow-hidden -> img scale-105 transition-transform duration-700"
+  },
+  "testing": {
+    "attributes": "All interactive elements (nav links, buttons, language switcher, forms, cards) MUST include `data-testid` attributes (e.g., `data-testid=\"hero-book-button\"`, `data-testid=\"nav-link-wellness\"`)."
+  },
+  "instructions_to_main_agent": [
+    "Use standard HTML tags (section, div, span) styled with Tailwind for the layout. Avoid wrapping everything in Shadcn cards.",
+    "Implement Lucide React icons for minimal functional indicators (e.g., arrows, checkmarks, phone, map-pin).",
+    "Ensure the hero section takes full height (min-h-screen) with the lake image as background, darkened enough to make the H1 'Váš súkromný kúsok raja v Štiavnických vrchoch' readable.",
+    "Use a sticky header with the provided logo and a functional-looking SK/EN/DE language switcher.",
+    "The 'About' section should feel editorial: oversized typography and a poetic layout.",
+    "The 'Rooms' section should list 4 types (Single, Double, Family, Maisonette) in a clean 2x2 grid.",
+    "The 'Wellness & Beach' should be a split layout using the sauna image.",
+    "The 'Surroundings' section should use the hiking, winter, and paddleboard images.",
+    "Include a photo gallery using CSS columns for a masonry effect.",
+    "Include MICE/Business and Recreational vouchers text blocks.",
+    "Add 'data-testid' to all buttons and actionable items."
+  ]
+}
